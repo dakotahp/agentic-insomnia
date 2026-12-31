@@ -92,6 +92,8 @@ SemVer. release-please (`.github/workflows/release-please.yml`) makes every rele
   - `feat!:` or a `BREAKING CHANGE:` footer, for breaking CLI, config, or session file
     changes: major (confirm with the user first)
   - `docs:`, `test:`, `refactor:`, `chore:`, and `ci:` do not trigger a release
+- Dependabot uses `fix(deps):` for dependencies that users install, so those updates trigger a
+  patch release. It uses `chore(deps-dev):` for development tools.
 - On each push to `master`, release-please opens or updates a release PR. It bumps
   `package.json`, `.claude-plugin/plugin.json`, `.release-please-manifest.json`, and
   `CHANGELOG.md`. Merging that PR creates the `vX.Y.Z` tag and the GitHub release.
