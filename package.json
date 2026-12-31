@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "eslint": "^10.17.0",
-    "globals": "^17.14.0"
+    "globals": "^17.15.1"
   },
   "engines": {
     "node": ">=22.12.0"
